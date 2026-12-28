@@ -6,4 +6,4 @@ Prebuilt CMake binaries and packages compiled for Android ARM64 (`aarch64` / `ar
 
 - Provides ready-to-use CMake packages for ARM64 Android environments.
 - **Ninja is not included** in these builds.
-- Source code is not included in this repository or release packages.
+- Source code is not included.
